@@ -1,0 +1,6 @@
+{
+  "name": "Presensi TPQ Al-Adzkiyaa'",
+  "description": "Sistem Presensi Digital Berbasis QR Code & Face Recognition dengan Voice Announcer, Rekap Kelas & Bulanan untuk TPQ Al-Adzkiyaa'",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
